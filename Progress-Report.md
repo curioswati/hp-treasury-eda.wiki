@@ -1,0 +1,7 @@
+#### Week 1:
+* Set up scraping for expenditure and receipts based on yearly intervals for past 10 years i.e. till 2008.
+* Set up wrangling script for wrangling the data, i.e. add required missing columns and concatenate similar reports year and DDO wise.
+* plot the first bar chart to compare the distribution of GROSS amount ddo wise.
+
+#### Week 2(Till now):
+* update scraper to collect monthly data between custom dates.
