@@ -5,4 +5,5 @@
 * plot the first bar chart to compare the distribution of GROSS amount ddo wise.
 
 #### Week 2(Till now):
+* Discussed with Akshay regarding how and what to analysis.
 * update scraper to collect monthly data between custom dates.
