@@ -7,3 +7,4 @@
 #### Week 2(Till now):
 * Discussed with Akshay regarding how and what to analysis.
 * update scraper to collect monthly data between custom dates.
+* wrote functions for plotting soe and ddo wise expenditure data for simple comparisons over SOEs, districts and timeseries distribution.
