@@ -4,7 +4,12 @@
 * Set up wrangling script for wrangling the data, i.e. add required missing columns and concatenate similar reports year and DDO wise.
 * plot the first bar chart to compare the distribution of GROSS amount ddo wise.
 
-#### Week 2(Till now):
+#### Week 2:
 * Discussed with Akshay regarding how and what to analysis.
 * update scraper to collect monthly data between custom dates.
 * wrote functions for plotting soe and ddo wise expenditure data for simple comparisons over SOEs, districts and timeseries distribution.
+
+#### Week 3:
+* Updated scraper to scrape only from the 10th query i.e. which gives the consolidated data from all the parameters.
+* Scraped new datasets, munged old ones and merged them into one.
+* Created analysis reports and updated docs.
