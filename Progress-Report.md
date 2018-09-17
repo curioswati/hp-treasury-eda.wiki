@@ -11,5 +11,6 @@
 
 #### Week 3:
 * Updated scraper to scrape only from the 10th query i.e. which gives the consolidated data from all the parameters.
+* Also, now only scraping using one big interval instead of yearly or monthly scraping as the consolidated datasets have the date of expenditure reported in them.
 * Scraped new datasets, munged old ones and merged them into one.
 * Created analysis reports and updated docs.
