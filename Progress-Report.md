@@ -15,6 +15,11 @@
 * Scraped new datasets, munged old ones and merged them into one.
 * Created analysis reports and updated docs.
 
-#### Week 4 (Till now):
+#### Week 4:
 * Updated existing expenditure plots to use altair.
 * Scraped and munged Receipt data.
+* Done Receipt Analysis similar to Expenditure.
+
+#### Week 5:
+* Add more different analysis plots for Receipts.
+* Comparative analysis for Receipts and Expenditure.
